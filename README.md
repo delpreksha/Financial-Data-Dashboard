@@ -14,7 +14,30 @@ The application implements an end-to-end pipeline covering data ingestion, prepr
 
 ## Dashboard Preview
 
-*Dashboard screenshots coming soon.*
+![Risk-Return Analysis](Screenshots/risk-return-analysis.png)
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="Screenshots/security-market-line.png" alt="Security Market Line" width="100%">
+    </td>
+    <td width="50%">
+      <img src="Screenshots/portfolio-diversification.png" alt="Portfolio Diversification" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="Screenshots/efficient-frontier.png" alt="Efficient Frontier" width="100%">
+    </td>
+    <td width="50%">
+      <img src="Screenshots/trading-signals.png" alt="Trading Signals" width="100%">
+    </td>
+  </tr>
+</table>
+
+[View all dashboard screenshots](Screenshots/)
+
+
 
 ---
 
